@@ -1,4 +1,5 @@
-<img width="1920" height="1920" alt="app" src="https://github.com/user-attachments/assets/b4546590-b609-4616-9ccc-68cabcd41249" />
+<img width="480" height="480" alt="app" src="https://github.com/user-attachments/assets/34fe4784-5537-4e63-a7c8-0c5472cbc0c0" />
+
 
 
 # Bare Bones V2
