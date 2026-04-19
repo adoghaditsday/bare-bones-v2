@@ -4,7 +4,7 @@
 
 # Bare Bones V2
 
-A CustomTkinter rewrite scaffold for your player with:
+Now updated with:
 - main player window
 - CustomTkinter-based playlist UI
 - borderless minimal/music mode
